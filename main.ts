@@ -1,4 +1,6 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// Emberfall Vale 星火谷大冒险 — an original open-world browser game: explore the vale on foot
+// or by buggy, follow the golden route between landmarks, collect the five Star Shards and
+// light the Crystal Tower beacon. Entry program (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
